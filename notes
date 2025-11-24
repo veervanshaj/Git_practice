@@ -1,0 +1,4 @@
+git log to see history
+use git checkout to go idhar udhar in commit branches
+git checkout <commit_id>
+
